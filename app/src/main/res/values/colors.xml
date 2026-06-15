@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 기본 테마 색상 -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- 커스텀 다크 테마 색상 -->
+    <color name="dark_background">#121212</color>
+    <color name="dark_card_bg">#1e1e1e</color>
+    <color name="point_green">#006b3e</color>
+    <color name="text_light">#ededed</color>
+</resources>
